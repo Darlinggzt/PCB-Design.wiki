@@ -9,4 +9,9 @@
   (3) 重命名，选中Page，Design，Rename或者选中Page，右键Rename;  
   (4) 放大缩小，以鼠标为中心，I放大，O缩小或者用鼠标滚轮放大缩小;  
   (5) 设置文件尺寸等，Options，Design Template;背景颜色Options，Preferences；  
-  (6) 开始，Cadence，Design Entry CIS进行Schematic设计;  
+  (6) 开始，Cadence，Design Entry CIS进行Schematic设计;    
+2 Creat a Library  
+  (1) 创建Lib，File，New，Library;  
+  (2) 将Lib移动到自己的盘目录中，选中Lib，右键Save AS放置到自己所设位置;  
+  (3) 新建元件，选中Lib(D：StudySoft。。。)，右键New Part;  
+  (4) 拖动鼠标，选中要修改的引脚，以一个文档形式修改，右键Edit Properties;
