@@ -14,4 +14,7 @@
   (1) 创建Lib，File，New，Library;  
   (2) 将Lib移动到自己的盘目录中，选中Lib，右键Save AS放置到自己所设位置;  
   (3) 新建元件，选中Lib(D：StudySoft。。。)，右键New Part;  
-  (4) 拖动鼠标，选中要修改的引脚，以一个文档形式修改，右键Edit Properties;
+  (4) 拖动鼠标，选中要修改的引脚，以一个文档形式修改，右键Edit Properties;  
+  (5) 显示元件属性Options，Part Properties;  
+  (6) 设置栅格，任意起点和终点，Options，Preferences，Grid Display，取消Pointer snap to grid的勾，完成;完成绘图后，还需勾上  
+  (7) 元件分块，New Parts，Parts per Pkg（元件分为几部分来画），Package Type（Homogeneous 同质，芯片内部结构相同如NE5532；Heterogeneous 芯片上每个模块功能不同）;  
