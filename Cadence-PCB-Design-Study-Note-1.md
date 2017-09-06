@@ -15,6 +15,7 @@
   (2) 将Lib移动到自己的盘目录中，选中Lib，右键Save AS放置到自己所设位置;  
   (3) 新建元件，选中Lib(D：StudySoft。。。)，右键New Part;  
   (4) 拖动鼠标，选中要修改的引脚，以一个文档形式修改，右键Edit Properties;  
-  (5) 显示元件属性Options，Part Properties;  
+  (5) 显示元件属性Options，Part Properties可修改元件属性如隐藏管脚名字;  
   (6) 设置栅格，任意起点和终点，Options，Preferences，Grid Display，取消Pointer snap to grid的勾，完成;完成绘图后，还需勾上  
-  (7) 元件分块，New Parts，Parts per Pkg（元件分为几部分来画），Package Type（Homogeneous 同质，芯片内部结构相同如NE5532；Heterogeneous 芯片上每个模块功能不同）;  
+  (7) 元件分块，New Parts，Parts per Pkg（元件分为几部分来画），Package Type（Homogeneous 同质，芯片内部结构相同如NE5532；Heterogeneous 芯片上每个模块功能不同），Homogeneous画好一个后Ctrl+N，自动切换到另一个，但需修改引脚编号，Ctrl+B返回上一级;Heterogeneous功能不同，不需额外画电源管脚      
+  (8) 放置正负极性，Place Text，再设置栅格点，双击可修改;  
