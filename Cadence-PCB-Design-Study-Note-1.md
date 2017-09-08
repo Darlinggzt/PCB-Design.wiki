@@ -19,3 +19,6 @@
   (6) 设置栅格，任意起点和终点，Options，Preferences，Grid Display，取消Pointer snap to grid的勾，完成;完成绘图后，还需勾上  
   (7) 元件分块，New Parts，Parts per Pkg（元件分为几部分来画），Package Type（Homogeneous 同质，芯片内部结构相同如NE5532；Heterogeneous 芯片上每个模块功能不同），Homogeneous画好一个后Ctrl+N，自动切换到另一个，但需修改引脚编号，Ctrl+B返回上一级;Heterogeneous功能不同，不需额外画电源管脚      
   (8) 放置正负极性，Place Text，再设置栅格点，双击可修改;  
+3 Schematic  
+  (1) 元件编号，选中原理图文件，Tools，Annotate，Action内选择Incremental reference update;  
+  (2) 原理图中使用Heter属性元件时，需现在库中修改Options，Part Properties，New Property（填写Name和Value）;  
