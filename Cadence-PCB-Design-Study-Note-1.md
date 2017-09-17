@@ -22,3 +22,8 @@
 3 Schematic  
   (1) 元件编号，选中原理图文件，Tools，Annotate，Action内选择Incremental reference update;  
   (2) 原理图中使用Heter属性元件时，需现在库中修改Options，Part Properties，New Property（填写Name和Value）;  
+  (3) 点击原理图编辑框，选择菜单栏中Place或者快捷键P，软件本身库选择（安装目录下，tools，capture，library，）电容电阻库（Discrete.olb）；库搜索，点击search for part（这里是搜索安装目录下库），填写需要搜索的元件符号，搜索。  
+  (4) 连线place wire，鼠标右键End wire；快捷键W，结束不与其他元件连线，w后连线双击，连线任意角度连接，选择wire，按住shift  
+  (5) 使用网络名称（Net），点击Place net alias（注意这里的net是在**同一个Schematic**下连接）；悬空引脚，使用标号place no connect  
+  (6) 放置总线，Place Bus，总线编号名字不能有数字，总线和信号线之间只能用网络名称相连（总线与信号线连接Place bus entry）；  
+  (7) 不同原理图上的链接，Place off-Page Connector，
