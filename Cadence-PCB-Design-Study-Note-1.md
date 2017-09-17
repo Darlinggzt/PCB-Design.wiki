@@ -26,4 +26,4 @@
   (4) 连线place wire，鼠标右键End wire；快捷键W，结束不与其他元件连线，w后连线双击，连线任意角度连接，选择wire，按住shift  
   (5) 使用网络名称（Net），点击Place net alias（注意这里的net是在**同一个Schematic**下连接）；悬空引脚，使用标号place no connect  
   (6) 放置总线，Place Bus，总线编号名字不能有数字，总线和信号线之间只能用网络名称相连（总线与信号线连接Place bus entry）；  
-  (7) 不同原理图上的链接，Place off-Page Connector  
+  (7) **不同原理图**上的链接，Place off-Page Connector  
