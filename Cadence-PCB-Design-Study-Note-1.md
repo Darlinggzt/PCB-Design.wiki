@@ -27,9 +27,9 @@
   (5) 使用网络名称（Net），点击Place net alias（注意这里的net是在**同一个Schematic**下连接）；悬空引脚，使用标号place no connect  
   (6) 放置总线，Place Bus，总线编号名字不能有数字，总线和信号线之间只能用网络名称相连（总线与信号线连接Place bus entry）；  
   (7) **不同原理图**上的链接，Place off-Page Connector  
-4 编辑原理图
-  (1) 选中工程，Edit，Browse，Parts（可查看元件编号和值），
-  (2) 电气规则检查，选中工程，Tools，Design Rules Check，
-  (3) 查找Edit，Find
-  (4) 元件的更新和替换，打开Cache，选中要替换的元件，Replace Cache；选中要更新的元件，Update Cache；Cleanup Cache清除不存在的元件；  
-  (5) 移动元件，打断连接，Alt+选中元件
+4 编辑原理图  
+  (1) 选中工程，Edit，Browse，Parts（可查看元件编号和值），  
+  (2) 电气规则检查，选中工程，Tools，Design Rules Check，  
+  (3) 查找Edit，Find  
+  (4) 元件的更新和替换，打开Cache，选中要替换的元件，Replace Cache；选中要更新的元件，Update Cache；Cleanup Cache清除不存在的元件；    
+  (5) 移动元件，打断连接，Alt+选中元件  
