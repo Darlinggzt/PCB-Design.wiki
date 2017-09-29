@@ -16,7 +16,12 @@
 （3） 放置元件2引脚，选择Layout，Pins，控制面板右侧，Connect（有电气连接的管脚）、Mechanical（无电气连接的管脚），选择Connect，找到我们需要的焊盘Padstack,Copy mode（Rectangular焊盘直线排列，Polar焊盘弧形排列），选择Rectangular；  
 （4） 加入边框，Add，选择Line，使用坐标画线（i为增量，如ix 1.5）；画丝印层，选择Add，Line，选择Package Geometry类，选择Sillkscreen_TOP；画Place_Bound（作用在该区域禁止放入其他元件），选择Add，Rectangle，选择Package Geometry类，选择Place_Bound_TOP。  
 （5） 参考编号，选择Layout，Labels，RefDes，在Assembiy_TOP和丝印层Silkscreen_TOP需加上  
-（6） 存盘
+（6） 存盘  
+4 自定义封装（先在PCB Editor创建形状，再在Pad Designer调用形状）    
+（1） 打开PCB Editor，New，在Drawing Type栏选择Shape symbol  
+（2） 先创建BEGIN Layer：Shape（创建铜皮），Rectangular，创建矩形；Shape，Circular（创建弧形），将铜皮融合，选择Shape，Merge Shapes，点击铜皮；在File里点击Creat symbol；再创建SOLDERMask，和同上创建（只是大出0.2mm）  
+（3） 做完（2）后，先需在PCB Allergro设置：选择Setup，User Preferences，点击Paths，修改padpath和psmpath路径（添加我们自定义器件的路径）；打开Pad Designer， 选中Begin Layer，  在Regular Pad栏的Geometry中选择Shape，点击Shape，找到我们刚刚创建的焊盘
+
 
 
 
