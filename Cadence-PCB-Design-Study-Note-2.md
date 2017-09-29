@@ -24,11 +24,16 @@
 5 PQFP封装  
 （1） 先在Options里面选择旋转角度，在手工右键旋转，左键确定  
 6 通孔类封装  
-（1） 打开PCB Editor（先做flash焊盘），File，New，选中Flash symbol设置好后，在菜单栏选中Add，Flash（Inner diameter内圆直径，Outer diameter外圆直径，Spoke width开口），然后File，Creat symbol    
+（1） 打开PCB Editor（先做**flash焊盘**），File，New，选中Flash symbol设置好后，在菜单栏选中Add，Flash（Inner diameter内圆直径，Outer diameter外圆直径，Spoke width开口），然后File，Creat symbol    
 （2） 打开Pad Designer，在Drill/Slot hole栏Hole type选择圆形钻孔Circle Drill，Plating（表示孔壁是否上锡）选择plated，钻孔直径Drill diameter中写1mm；在出光绘文件栏Drill/Slot symbol的Figure选择六角形HexagonX，characters可写A，Width和Height 1mm；   
 （3） Layer层：选中Begin Layer，在Regular Pad栏Geometry中选择Square，Thermal Relief栏选择Square，Anti Pad栏选择Square（比表层数据大0.1mm），将Begin Layer的数据拷贝到End Layer层；**DEFAULT INTERNAL**（内层，重要，主要是和电源、地相接，需设计为负片格式），在Regular Pad栏Geometry中选择Circle，**Thermal Relief栏选择我们刚刚设计的焊盘**，Anti Pad栏选择Circle（比焊盘数据大0.1mm）  
 （4） 建议普通圆形焊盘，将所对应的层的Geometry栏选择Circle，  
-（5） 使用封装向导完成创建，打开PCB Editor，File，New，选择Package symbol（wizard），可选择不同的Package Type，选好后Next，点击Load Template，Next，选择尺寸单位和精度，在Refereence designator prefix中写入器件标号，如S*，Next，填写参数，Next，选择管脚焊盘（我们自己设计的），
+（5） 使用封装向导完成创建，打开PCB Editor，File，New，选择Package symbol（wizard），可选择不同的Package Type，选好后Next，点击Load Template，Next，选择尺寸单位和精度，在Refereence designator prefix中写入器件标号，如S*，Next，填写参数，Next，选择管脚焊盘（我们自己设计的）  
+7 非电气属性封装（以电源插座为例）  
+（1） 打开PCB Editor，建立Flash焊盘， Add选择Frectangle，画出需要扣掉的部分  
+（2） 打开Pad Designer，在Drill/Slot hole栏Hole type选择Rectangle Slot，Plating（表示孔壁是否上锡）选择plated，Slot sizeX写入2.5，Slot sizeY写入1（矩形）  
+（3） 设置Layer层  
+（4） 无电气属性的空，在Parameter里面在Drill/Slot hole栏Hole type选择Circle Drill，Plating（表示孔壁是否上锡）选择Non_plated（不灌锡），Drill diameter写入1.7
   
 
 
