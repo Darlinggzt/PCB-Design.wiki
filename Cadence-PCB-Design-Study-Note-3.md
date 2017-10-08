@@ -7,3 +7,8 @@
 （5） 添加安装孔，Place，Mannually，在Advanced Setting下勾选Library，在Placement List里面可选择自己需要的安装孔，可先放置安装中在板子里面，再选择Edit，选择Move，使用坐标命令放置；  
 （6） 设置板子层叠结构，Setup，Cross-Section；  
 （7） **内垫层铺铜**，在Edit中选择Z-copy，在options中选择ETCH（走线），GND，勾选Creat dynamic shape，使offset为0，同样设置POWER层；  
+**2 布局前的准备工作**   
+（1）**导入网表**，File，Import，Logic， 在Import logic type栏选择Design entry CIS，在Import directory栏中找到我们生成网表所在的目录；  
+（2） 栅格点设置，Setup，Grid，可将非电气栅格点和电气栅格点设置不同；   
+（3）   
+  
