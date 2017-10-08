@@ -9,6 +9,8 @@
 （7） **内垫层铺铜**，在Edit中选择Z-copy，在options中选择ETCH（走线），GND，勾选Creat dynamic shape，使offset为0，同样设置POWER层；  
 **2 布局前的准备工作**   
 （1）**导入网表**，File，Import，Logic， 在Import logic type栏选择Design entry CIS，在Import directory栏中找到我们生成网表所在的目录；  
-（2） 栅格点设置，Setup，Grid，可将非电气栅格点和电气栅格点设置不同；   
-（3）   
+（2） 栅格点设置，Setup，Grid，可将非电气栅格点和电气栅格点设置不同；  
+**3 PCB布局**  
+（1）手工摆放元件，Place，mannually，打开Placement List对话框下拉菜单选择Components by refdes，   
+  
   
