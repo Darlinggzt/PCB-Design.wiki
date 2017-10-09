@@ -16,6 +16,8 @@
 （3）对已放置好的元件旋转，Edit，Move，选中元件，右键Rotate；  
 （4）原理图感知器件摆放，在OrCAD Capture CIS中选中工程， Options，Preferences，Miscellaneous，在Intertool Communication栏中勾选上Enable Intertool Communication；  
 （5）在OrCAD capture CIS中选中工程中要摆放的元件，右键选择PCB Editor Select，这样就可以在PCB Editor中摆放了  
-（6）**将整个页面上的元件摆放到PCB中**，选中工程中的Schematic需要整体摆放的页面，Editor，Browse，Parts，点击OK，在列表中选中所有元件，点击Edit，Properties（编辑属性），点击New，在填写栏中写入需要的属性和值（如Page，1），设置好后点击OK，关掉窗口并保存；重新选中工程文件，Tools，重新生成Netlist，点击Setup，Edit，修改记事本中代码在ComponentInstanceProps栏中加入PAGE=YES（激活PAGE），保存，勾选上Create or Update PCB Editor Board，在Options栏中填写自己所画PCB的路径，**勾选上Allow User Defined Properties**，在PCB Editor中重新导入网表，File，Import，Logic，勾选Creat user-defined properties；利用快速摆放，Place，Quickplace，选中Place by property/value填写刚刚设置的Page和相应的值，然后再Edge中可选择摆放区域，在Board Side可选摆放在顶层还是底层，设置好后点击Place
+（6）**将整个页面上的元件摆放到PCB中**，选中工程中的Schematic需要整体摆放的页面，Editor，Browse，Parts，点击OK，在列表中选中所有元件，点击Edit，Properties（编辑属性），点击New，在填写栏中写入需要的属性和值（如Page，1），设置好后点击OK，关掉窗口并保存；重新选中工程文件，Tools，重新生成Netlist，点击Setup，Edit，修改记事本中代码在ComponentInstanceProps栏中加入PAGE=YES（激活PAGE），保存，勾选上Create or Update PCB Editor Board，在Options栏中填写自己所画PCB的路径，**勾选上Allow User Defined Properties**，在PCB Editor中重新导入网表，File，Import，Logic，勾选Creat user-defined properties；利用快速摆放，Place，Quickplace，选中Place by property/value填写刚刚设置的Page和相应的值，然后再Edge中可选择摆放区域，在Board Side可选摆放在顶层还是底层，设置好后点击Place  
+（7）**Allegro中删除元件，先点一下删除delete，再讲需要删除的元件或者管脚括起来，然后再点一下删除delete或者ESC键**  
+（8）
   
   
