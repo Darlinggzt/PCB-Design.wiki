@@ -19,7 +19,7 @@
 （6）**将整个页面上的元件摆放到PCB中**，选中工程中的Schematic需要整体摆放的页面，Editor，Browse，Parts，点击OK，在列表中选中所有元件，点击Edit，Properties（编辑属性），点击New，在填写栏中写入需要的属性和值（如Page，1），设置好后点击OK，关掉窗口并保存；重新选中工程文件，Tools，重新生成Netlist，点击Setup，Edit，修改记事本中代码在ComponentInstanceProps栏中加入PAGE=YES（激活PAGE），保存，勾选上Create or Update PCB Editor Board，在Options栏中填写自己所画PCB的路径，**勾选上Allow User Defined Properties**，在PCB Editor中重新导入网表，File，Import，Logic，勾选Creat user-defined properties；利用快速摆放，Place，Quickplace，选中Place by property/value填写刚刚设置的Page和相应的值，然后再Edge中可选择摆放区域，在Board Side可选摆放在顶层还是底层，设置好后点击Place  
 （7）**Allegro中删除元件，先点一下删除delete，再讲需要删除的元件或者管脚括起来，然后再点一下删除delete或者ESC键**  
 （8）**整体导入所有元件**，导入网表后选择Place，Quickplace，勾选上place all components，在placement Position勾选上Around package keepin；电路板布局，选择Edit，Move，在Find标签里面选择Symbol，输入要找的元件名字，那么元件就会跟随你的鼠标；  
-**4 PCB板布线 **  
+**4 PCB板布线**  
 （1） **约束的设置**，点击菜单中标有“CM”（Cmgr）字样按钮，约束区域规则示例（点击Physcial，选中All Layers，点击工程名，右键Creat，Region，创建一个名字并保存，此时工程名处出现一个“+”号，点击加号，在下拉栏中设置线宽等参数，设置好后关闭窗口；下面画约束区域，点Shape，Rectangular，在右侧Options栏中Active Class and Subclass栏中选择Constaint Region并选择All，在Assign to Region中选择刚刚创建的约束规则，点击OK；再在PCB区域画出约束框，右键Done）或者点击Physcial，选中All Layers，修改里面参数     
 （2）过孔添加，Setup，Constranint，Physical constraint set下的All Layers，点击右侧PCS对应的via栏（单击即可），弹出Edit Via List对话框，在左边选择所需的via类型，它会自动出现在右侧，将要默认的via类型up到第一就行；   
 （3）**设置网络走线**，先找到网络的连线标号，Display，Element，在Find栏中只勾选上Nets，找到Nets标号名；再在Setup，constraint，physical，点击Net，修改需要特别处理的走线线宽； 
