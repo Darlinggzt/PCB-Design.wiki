@@ -42,7 +42,11 @@
 （2）动态铜皮检查，Tools，Quick Reports，Shape Dynamic State；  
 （3）孤岛检查，Tools，Quick Reports，Shape Islands；  
 （4）DRC检查，Tools，Quick Reports，Design Rules Check Report；  
-（5）数据库检查，Tools，Update DRC，勾选上Update all DRC和Check shape outlines，点击Check
+（5）数据库检查，Tools，Update DRC，勾选上Update all DRC和Check shape outlines，点击Check  
+**7 生成丝印**  
+（1）加入测试标记，Add，Text，在Options栏选择Manufaturing，Autosilk_Top，可设置Marker size大小  
+8 光绘文件  
+（1）Manufaturing，Artwork，
   
 
 
