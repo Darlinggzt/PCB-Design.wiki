@@ -37,6 +37,12 @@
 （7）手工挖空，Shape，Mannual Void，选择挖空形状，点击铜皮挖空  
 （8）删除孤岛，Shape，Delate Islands，在options栏中选择层次，点击Delete all on layer  
 （9）铜皮合并，Shape，Merge shapes，逐个点击同一网络，同一性质（静态铜皮、动态铜皮）的铜皮  
+**6 最后检查**    
+（1）未布线检查，Tools，Quick Reports，Unconnected Pins Report；  
+（2）动态铜皮检查，Tools，Quick Reports，Shape Dynamic State；  
+（3）孤岛检查，Tools，Quick Reports，Shape Islands；  
+（4）DRC检查，Tools，Quick Reports，Design Rules Check Report；  
+（5）数据库检查，Tools，Update DRC，勾选上Update all DRC和Check shape outlines，点击Check
   
 
 
