@@ -28,7 +28,12 @@
 （6）显示飞线设置，Display，Show Rats，这里可以显示器件、走线等，如选择Nets，则需点击Net就行；Display，Blank Rats则是关闭飞线  
 （7）不同颜色高亮不同网络（电源分割），Display，Highlight，右栏Find中单独勾选上Nets，Options中选择你需要高亮网络的颜色，如选择地网络为蓝色，再点击地网络。  
 **5 PCB布线**  
-（1）  
+（1） BGA封装先对内部电源地进行扇出操作，Route，Fanout By Pick，在Find栏只勾选上Comps，点击BGA零件，此时可能只引出了信号线，电源和地没能引出，则在进行fanout之前先在Constranint中暂时清除电源和地的约束，再进行Fanout  
+（2）手工走线，Route，Connect（F3）；  
+（3）多引脚走线，Route，Connect，按住左键框住需要并行走线的引脚，再走线；  
+（4）蛇形走线（满足时序要求），Route，Delay Tune，Options栏中选择走线层次，Style中选择走线方式，设置完后，点击需要设置蛇形线的Net，拉出一个方框； 
+（5）测量，Display，Measure  
+（6） 
 
 
   
