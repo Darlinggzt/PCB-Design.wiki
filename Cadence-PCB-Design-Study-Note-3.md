@@ -33,7 +33,11 @@
 （3）多引脚走线，Route，Connect，按住左键框住需要并行走线的引脚，再走线；  
 （4）蛇形走线（满足时序要求），Route，Delay Tune，Options栏中选择走线层次，Style中选择走线方式，设置完后，点击需要设置蛇形线的Net，拉出一个方框；   
 （5）测量，Display，Measure  
-（6）铺铜操作（一般是针对电源和地），内垫层铺铜采用Z-Copy（初学者内垫层采用正片）；某一区域铺铜设置，Shape，选择铺铜形状（Polygon、Rectangular、Circular），如选择Rectangular，在右栏Options选择Etch，Top，Shape Fill栏中选择哪种形式铺铜，在Assign net name选择指定网络，在需要铺铜区域进行铺铜；编辑铺铜边界，Shape，Edit Boundary，点击铺铜边界，在Segment Type选择走线方式，再点击边界，如走线矩形，最后一定要回到边界  
+（6）铺铜操作（一般是针对电源和地），内垫层铺铜采用Z-Copy（初学者内垫层采用正片）；某一区域铺铜设置，Shape，选择铺铜形状（Polygon多边形、Rectangular、Circular），如选择Rectangular，在右栏Options选择Etch，Top，Shape Fill栏中选择哪种形式铺铜，在Assign net name选择指定网络，在需要铺铜区域进行铺铜；编辑铺铜边界，Shape，Edit Boundary，点击铺铜边界，在Segment Type选择走线方式，再点击边界，如走线矩形，最后一定要回到边界  
+（7）手工挖空，Shape，Mannual Void，选择挖空形状，点击铜皮挖空  
+（8）删除孤岛，Shape，Delate Islands，在options栏中选择层次，点击Delete all on layer  
+  
+
 
 
   
