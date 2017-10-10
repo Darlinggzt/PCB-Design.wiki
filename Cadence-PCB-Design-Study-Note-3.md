@@ -22,7 +22,7 @@
 **4 PCB板布线准备**  
 （1） **约束的设置**，点击菜单中标有“CM”（Cmgr）字样按钮，约束区域规则示例（点击Physcial，选中All Layers，点击工程名，右键Creat，Region，创建一个名字并保存，此时工程名处出现一个“+”号，点击加号，在下拉栏中设置线宽等参数，设置好后关闭窗口；下面画约束区域，点Shape，Rectangular，在右侧Options栏中Active Class and Subclass栏中选择Constaint Region并选择All，在Assign to Region中选择刚刚创建的约束规则，点击OK；再在PCB区域画出约束框，右键Done）或者**点击Physcial，选中All Layers，修改里面参数**     
 （2）过孔添加，Setup，Constranint，Physical constraint set下的All Layers，点击右侧PCS对应的via栏（单击即可），弹出Edit Via List对话框，在左边选择所需的via类型，它会自动出现在右侧，将要默认的via类型up到第一就行；   
-（3）**设置网络走线**，先找到网络的连线标号，Display，Element，在Find栏中只勾选上Nets，找到Nets标号名；再在Setup，constraint，physical，点击Net，修改需要特别处理的走线线宽； 
+（3）**设置网络走线**，先找到网络的连线标号，Display，Element，在Find栏中只勾选上Nets，找到Nets标号名；再在Setup，constraint，physical，点击Net，修改需要特别处理的走线线宽；   
 （4）**约束区域作用**：可改变走线宽度，方便走线（外部走线是30mil，在芯片内部只能走8mil），操作方法见（1）；  
 （5）走线栅格点设置（通常比布局栅格点小），Setup，Grid，设置里面走线格点参数如栅格点设置成1mil；  
 （6）显示飞线设置，Display，Show Rats，这里可以显示器件、走线等，如选择Nets，则需点击Net就行；Display，Blank Rats则是关闭飞线  
